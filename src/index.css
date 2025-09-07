@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* optional */
+.prose :where(code){ border-radius:.25rem; padding:.125rem .25rem; }
